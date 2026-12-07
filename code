@@ -1,5 +1,10 @@
  iam trying to create code conflict
+<<<<<<< HEAD
  iam already created some files in remote 
  now i have to witness the code conflict using this commit
  now i am trying again to merge the conflict
+=======
+iam creating additional data in remote repository to create code conflict
+
+>>>>>>> 03e8befb5347bd26a558b90da7c3deb335823888
 
